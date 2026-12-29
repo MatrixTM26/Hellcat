@@ -310,4 +310,4 @@ App.ErrorHandler(500, (Req, Err) ->
 
 ## Contact
 
-[COSTACT](mailto:anonymous.matrixtm26.dev@gmail.com)
+[CONTACT](mailto:anonymous.matrixtm26.dev@gmail.com)
