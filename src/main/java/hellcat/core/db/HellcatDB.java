@@ -7,12 +7,10 @@ import java.util.concurrent.BlockingQueue;
 import java.util.concurrent.TimeUnit;
 
 public class HellcatDB {
-
     private final String DSN;
     private final HellcatDBPool Pool;
 
     public static class HellcatDBException extends RuntimeException {
-
         public HellcatDBException(String Message) {
             super(Message);
         }
@@ -23,7 +21,6 @@ public class HellcatDB {
     }
 
     public static class HellcatDBQueryException extends HellcatDBException {
-
         public HellcatDBQueryException(String Message) {
             super(Message);
         }
@@ -34,7 +31,6 @@ public class HellcatDB {
     }
 
     public static class HellcatDBMigrationException extends HellcatDBException {
-
         public HellcatDBMigrationException(String Message) {
             super(Message);
         }
@@ -151,9 +147,9 @@ public class HellcatDB {
 
     public void Migrate(Map<String, String> Migrations) {
         Execute("CREATE TABLE IF NOT EXISTS _hellcat_migrations ("
-                + "id INTEGER PRIMARY KEY AUTOINCREMENT, "
-                + "name TEXT NOT NULL UNIQUE, "
-                + "appliedat TEXT NOT NULL)");
+            + "id INTEGER PRIMARY KEY AUTOINCREMENT, "
+            + "name TEXT NOT NULL UNIQUE, "
+            + "appliedat TEXT NOT NULL)");
 
         Set<String> Applied = new HashSet<>();
         List<Map<String, Object>> Rows = Query("SELECT LOWER(name) AS name FROM _hellcat_migrations ORDER BY id");
@@ -228,7 +224,6 @@ public class HellcatDB {
     }
 
     private static class HellcatDBPool {
-
         private final String DSN;
         private final BlockingQueue<Connection> Idle;
         private final int MaxConns;

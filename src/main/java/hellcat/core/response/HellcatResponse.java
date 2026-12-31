@@ -7,7 +7,6 @@ import java.nio.file.Files;
 import java.util.*;
 
 public class HellcatResponse {
-
     private static final ObjectMapper Json = new ObjectMapper();
 
     protected static final Map<Integer, String> StatusMessages = new LinkedHashMap<>();
@@ -212,14 +211,12 @@ public class HellcatResponse {
     }
 
     public static class HellcatResponseException extends RuntimeException {
-
         public HellcatResponseException(String Message) {
             super(Message);
         }
     }
 
     public static class HellcatFileResponseException extends HellcatResponseException {
-
         public HellcatFileResponseException(String Message) {
             super(Message);
         }

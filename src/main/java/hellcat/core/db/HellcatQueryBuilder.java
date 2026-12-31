@@ -3,7 +3,6 @@ package hellcat.core.db;
 import java.util.*;
 
 public class HellcatQueryBuilder {
-
     private final HellcatDB DB;
     private final String TableName;
     private final List<String> Conditions = new ArrayList<>();

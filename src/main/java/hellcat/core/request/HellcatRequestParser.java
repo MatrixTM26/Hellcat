@@ -6,7 +6,6 @@ import java.nio.charset.StandardCharsets;
 import java.util.*;
 
 public class HellcatRequestParser {
-
     public static HellcatRequest Parse(byte[] RawData, String[] RemoteAddress) {
         HellcatRequest Request = new HellcatRequest();
         Request.RemoteAddress = RemoteAddress;

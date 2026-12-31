@@ -15,30 +15,25 @@ import java.util.function.Function;
 import java.util.zip.GZIPOutputStream;
 
 public class HellcatMiddlewares {
-
     public static class HellcatMiddlewareException extends RuntimeException {
-
         public HellcatMiddlewareException(String Message) {
             super(Message);
         }
     }
 
     public static class HellcatAuthException extends HellcatMiddlewareException {
-
         public HellcatAuthException(String Message) {
             super(Message);
         }
     }
 
     public static class HellcatCsrfException extends HellcatMiddlewareException {
-
         public HellcatCsrfException(String Message) {
             super(Message);
         }
     }
 
     public static class HellcatCorsMiddleware implements HellcatMiddleware {
-
         private final List<String> AllowedOrigins;
         private final List<String> AllowedMethods;
         private final List<String> AllowedHeaders;
@@ -93,7 +88,6 @@ public class HellcatMiddlewares {
     }
 
     public static class HellcatRateLimitMiddleware implements HellcatMiddleware {
-
         private final int MaxRequests;
         private final int WindowSeconds;
         private final ConcurrentHashMap<String, List<Long>> Counters = new ConcurrentHashMap<>();
@@ -130,7 +124,6 @@ public class HellcatMiddlewares {
     }
 
     public static class HellcatBasicAuthMiddleware implements HellcatMiddleware {
-
         private final String Username;
         private final String PasswordHash;
         private final String Realm;
@@ -173,7 +166,6 @@ public class HellcatMiddlewares {
     }
 
     public static class HellcatBearerAuthMiddleware implements HellcatMiddleware {
-
         private final Set<String> ValidTokens;
         private final Function<String, Boolean> ValidatorFunc;
 
@@ -207,7 +199,6 @@ public class HellcatMiddlewares {
     }
 
     public static class HellcatBodySizeLimitMiddleware implements HellcatMiddleware {
-
         private final int MaxBytes;
 
         public HellcatBodySizeLimitMiddleware(int MaxBytes) {
@@ -227,7 +218,6 @@ public class HellcatMiddlewares {
     }
 
     public static class HellcatGzipMiddleware implements HellcatMiddleware {
-
         private final int MinSizeBytes;
 
         public HellcatGzipMiddleware(int MinSizeBytes) {
@@ -261,7 +251,6 @@ public class HellcatMiddlewares {
     }
 
     public static class HellcatSecurityHeadersMiddleware implements HellcatMiddleware {
-
         @Override
         public Object Apply(HellcatRequest Request, Function<HellcatRequest, Object> Next) {
             Object Result = Next.apply(Request);
@@ -277,7 +266,6 @@ public class HellcatMiddlewares {
     }
 
     public static class HellcatCsrfMiddleware implements HellcatMiddleware {
-
         private static final Set<String> SafeMethods = Set.of("GET", "HEAD", "OPTIONS", "TRACE");
         private final String SecretKey;
         private final String CookieName;
@@ -323,7 +311,6 @@ public class HellcatMiddlewares {
     }
 
     public static class HellcatJsonValidatorMiddleware implements HellcatMiddleware {
-
         private final List<String> RequiredFields;
         private final Map<String, Class<?>> Schema;
 

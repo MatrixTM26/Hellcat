@@ -9,7 +9,6 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 public class HellcatRoute {
-
     public final String RoutePattern;
     public final Function<HellcatRequest, Object> Handler;
     public final List<String> Methods;

@@ -5,7 +5,6 @@ import java.util.List;
 import java.util.Map;
 
 public class HellcatTransactionContext implements AutoCloseable {
-
     private final Connection Conn;
     private final Runnable ReleaseConn;
     private boolean Done = false;

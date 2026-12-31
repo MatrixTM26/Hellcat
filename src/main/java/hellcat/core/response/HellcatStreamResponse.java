@@ -7,7 +7,6 @@ import java.util.Map;
 import java.util.function.Supplier;
 
 public class HellcatStreamResponse {
-
     public final Supplier<Iterable<byte[]>> GeneratorFunc;
     public final String ContentType;
     public final int StatusCode = 200;

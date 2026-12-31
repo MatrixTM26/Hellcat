@@ -6,7 +6,6 @@ import java.io.IOException;
 import java.util.Properties;
 
 public class ServerConfig {
-
     private static final String DefaultHost = "0.0.0.0";
     private static final int DefaultPort = 9926;
     private static final boolean DefaultDebug = false;

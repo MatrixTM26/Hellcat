@@ -19,7 +19,6 @@ import java.util.function.Function;
 import java.util.function.Supplier;
 
 public class HellcatApp {
-
     private final HellcatRouter Router;
     private final HellcatContext.HellcatSessionStore Sessions;
     private final HellcatContext.HellcatRequestContext Context;

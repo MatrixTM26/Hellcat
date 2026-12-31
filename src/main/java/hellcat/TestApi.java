@@ -13,7 +13,6 @@ import java.util.*;
 import java.util.concurrent.CopyOnWriteArrayList;
 
 public class TestApi {
-
     static final HellcatApp App = new HellcatApp("hellcat-super-secret-key-2026");
     static final HellcatContext.HellcatRequestContext RequestContext = App.GetContext();
 

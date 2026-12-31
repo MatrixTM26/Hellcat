@@ -9,7 +9,6 @@ import java.util.concurrent.ConcurrentHashMap;
 import java.util.regex.*;
 
 public class HellcatTemplateEngine {
-
     public String TemplateDirectory;
     private final Map<String, CacheEntry> Cache = new ConcurrentHashMap<>();
 
@@ -254,7 +253,6 @@ public class HellcatTemplateEngine {
     }
 
     private static class CacheEntry {
-
         final String Content;
         final long Mtime;
 
@@ -265,35 +263,30 @@ public class HellcatTemplateEngine {
     }
 
     public static class HellcatTemplateException extends RuntimeException {
-
         public HellcatTemplateException(String Message) {
             super(Message);
         }
     }
 
     public static class HellcatTemplateNotFoundException extends HellcatTemplateException {
-
         public HellcatTemplateNotFoundException(String Message) {
             super(Message);
         }
     }
 
     public static class HellcatTemplateRenderException extends HellcatTemplateException {
-
         public HellcatTemplateRenderException(String Message) {
             super(Message);
         }
     }
 
     public static class HellcatTemplateIncludeException extends HellcatTemplateException {
-
         public HellcatTemplateIncludeException(String Message) {
             super(Message);
         }
     }
 
     public static class HellcatTemplateExtendsException extends HellcatTemplateException {
-
         public HellcatTemplateExtendsException(String Message) {
             super(Message);
         }

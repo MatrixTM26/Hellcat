@@ -16,7 +16,6 @@ import java.util.function.BiFunction;
 import java.util.function.Function;
 
 public class HellcatConnectionHandler implements Runnable {
-
     private static final int SocketTimeoutMs = 10_000;
     private static final int KeepAliveTimeoutMs = 5_000;
     private static final int MaxRequestSize = 64 * 1024 * 1024;

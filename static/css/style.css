@@ -354,8 +354,8 @@ nav {
     align-items: center;
     gap: 13px;
     transition:
-        border-color 0.2s,
-        transform 0.2s;
+    border-color 0.2s,
+    transform 0.2s;
 }
 
 .stat-card:hover {
@@ -465,8 +465,8 @@ nav {
     border-radius: var(--radius-sm);
     background: var(--surface-2);
     transition:
-        border-color 0.15s,
-        background 0.15s;
+    border-color 0.15s,
+    background 0.15s;
 }
 
 .endpoint:hover {
@@ -553,9 +553,9 @@ nav {
     font-weight: 700;
     cursor: pointer;
     transition:
-        background 0.15s,
-        box-shadow 0.15s,
-        transform 0.1s;
+    background 0.15s,
+    box-shadow 0.15s,
+    transform 0.1s;
     flex-shrink: 0;
     white-space: nowrap;
 }
@@ -829,8 +829,8 @@ pre#output.err {
     top: 3px;
     left: 3px;
     transition:
-        transform 0.2s,
-        background 0.2s;
+    transform 0.2s,
+    background 0.2s;
 }
 
 .toggle.on {

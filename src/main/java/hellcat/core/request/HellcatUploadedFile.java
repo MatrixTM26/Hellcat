@@ -4,7 +4,6 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 
 public class HellcatUploadedFile {
-
     public final String Filename;
     public final String ContentType;
     public final byte[] Data;

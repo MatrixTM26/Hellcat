@@ -7,7 +7,6 @@ import java.util.function.BiFunction;
 import java.util.function.Function;
 
 public class HellcatRouter {
-
     private final String Prefix;
     private final List<HellcatRoute> Routes;
     private final List<HellcatMiddleware> GlobalMiddlewares;
@@ -139,7 +138,6 @@ public class HellcatRouter {
     }
 
     public static class StaticMount {
-
         public final String UrlPrefix;
         public final String DirectoryPath;
 

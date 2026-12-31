@@ -10,9 +10,7 @@ import javax.crypto.Mac;
 import javax.crypto.spec.SecretKeySpec;
 
 public class HellcatContext {
-
     public static class HellcatSessionStore {
-
         private final Map<String, SessionEntry> Store = new ConcurrentHashMap<>();
         private final Object StoreLock = new Object();
         private final int Ttl;
@@ -65,7 +63,6 @@ public class HellcatContext {
         }
 
         private static class SessionEntry {
-
             Map<String, Object> Data;
             long ExpiresAt;
 
@@ -77,7 +74,6 @@ public class HellcatContext {
     }
 
     public static class HellcatJwtUtil {
-
         private static final ObjectMapper Json = new ObjectMapper();
 
         public static String Encode(Map<String, Object> Payload, String SecretKey, int ExpiresIn) {
@@ -153,7 +149,6 @@ public class HellcatContext {
     }
 
     public static class HellcatRequestContext {
-
         private final ThreadLocal<Map<String, Object>> Data = ThreadLocal.withInitial(HashMap::new);
 
         public void Set(String Key, Object Value) {

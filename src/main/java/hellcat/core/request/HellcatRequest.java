@@ -7,7 +7,6 @@ import java.nio.charset.StandardCharsets;
 import java.util.*;
 
 public class HellcatRequest {
-
     private static final ObjectMapper Json = new ObjectMapper();
 
     public String Method = "";
@@ -130,28 +129,24 @@ public class HellcatRequest {
     }
 
     public static class HellcatRequestException extends RuntimeException {
-
         public HellcatRequestException(String Message) {
             super(Message);
         }
     }
 
     public static class HellcatRequestParseException extends HellcatRequestException {
-
         public HellcatRequestParseException(String Message) {
             super(Message);
         }
     }
 
     public static class HellcatJsonDecodeException extends HellcatRequestException {
-
         public HellcatJsonDecodeException(String Message) {
             super(Message);
         }
     }
 
     public static class HellcatMultipartException extends HellcatRequestException {
-
         public HellcatMultipartException(String Message) {
             super(Message);
         }

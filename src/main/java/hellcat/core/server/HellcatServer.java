@@ -10,7 +10,6 @@ import java.util.concurrent.Executors;
 import java.util.concurrent.atomic.AtomicBoolean;
 
 public class HellcatServer {
-
     public static final String DefaultHost = "0.0.0.0";
     public static final int DefaultPort = 9926;
 
@@ -25,7 +24,6 @@ public class HellcatServer {
     private ExecutorService ThreadPool;
 
     public static class HellcatServerException extends RuntimeException {
-
         public HellcatServerException(String Message) {
             super(Message);
         }
